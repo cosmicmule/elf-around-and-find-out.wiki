@@ -13,3 +13,8 @@ Use a keyboard. Move with **A / D**, jump with **W** and hold the **arrow keys**
 ### Behind the scenes
 
 The illustrated case study follows Manny, Codex and Claude from the first prototype to a ten-stage house design. See how playtesting changed the controls, the artwork and the pace of a run.
+## Explore the wiki
+
+* [[Player Guide]] — Keyboard controls, captures and common sticking points.
+* [[Levels and Bosses]] — The full house route, playable stages and ten very specific workplace demands.
+* [[Development Notes]] — Team responsibilities, browser technology and lessons from playtesting.
